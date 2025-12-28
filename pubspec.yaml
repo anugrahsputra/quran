@@ -1,0 +1,32 @@
+name: quran
+environment:
+  sdk: ">=3.10.4 <4.0.0"
+workspace:
+  - "apps/quran_app"
+
+  - "modules/shared"
+
+dev_dependencies:
+  melos: ^7.3.0
+
+melos:
+  scripts:
+    analyze:
+      run: flutter analyze
+      description: Run `flutter analyze` in all packages.
+
+    test:
+      run: flutter test
+      exec:
+        concurrency: 4
+      packageFilters:
+        dirExists: test
+      description: Run `flutter test` in all packages.
+
+    build:runner:
+      run: dart run build_runner build --delete-conflicting-outputs
+      exec:
+        concurrency: 4
+      packageFilters:
+        dependsOn: build_runner
+      description: Run `build_runner build` in all packages that depend on it.

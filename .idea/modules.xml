@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+<module fileurl="file://$PROJECT_DIR$/apps/quran_app/melos_quran_app.iml" filepath="$PROJECT_DIR$/apps/quran_app/melos_quran_app.iml"/>
+<module fileurl="file://$PROJECT_DIR$/modules/shared/melos_shared.iml" filepath="$PROJECT_DIR$/modules/shared/melos_shared.iml"/>
+<module fileurl="file://$PROJECT_DIR$/melos_quran.iml" filepath="$PROJECT_DIR$/melos_quran.iml"/>
+    </modules>
+  </component>
+</project>
